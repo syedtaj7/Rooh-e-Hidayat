@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Rooh-e-Hidayat: Umrah, Hajj and Quran guidance, redesigned">
+  <title>Rooh-e-Hidayat: Umrah, Hajj and Quran guidance, redesigned</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f19"/><stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14b8a6"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#eab308"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.6 0;0.6 0;-0.6 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0"/><stop offset="1" stop-color="#14b8a6" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#eab308"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <clipPath id="type"><rect x="0" y="0" width="0" height="360"><animate attributeName="width" from="0" to="1200" dur="1.6s" begin=".5s" fill="freeze" calcMode="spline" keySplines=".4 0 .2 1" keyTimes="0;1"/></rect></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+    .fade { opacity: 0; animation: up .9s cubic-bezier(.2,.7,.2,1) forwards; }
+    .chip { opacity: 0; animation: up .6s ease-out forwards; }
+    .cell { opacity: 0; animation: blink 4.5s ease-in-out infinite; }
+    .glow { animation: glow 2.6s ease-in-out infinite; }
+    .tw { animation: tw 2.8s ease-in-out infinite; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes blink { 0%, 100% { opacity: 0; } 50% { opacity: .16; } }
+    @keyframes glow { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+    @keyframes tw { 0%, 100% { opacity: .15; } 50% { opacity: .95; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fade, .chip { opacity: 1; } }
+  </style>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity=".55">
+    <circle cx="260" cy="90" r="150" fill="#14b8a6"><animateTransform attributeName="transform" type="translate" values="0 0;120 60;0 0" dur="14s" repeatCount="indefinite"/></circle>
+    <circle cx="950" cy="280" r="170" fill="#eab308"><animateTransform attributeName="transform" type="translate" values="0 0;-140 -50;0 0" dur="16s" repeatCount="indefinite"/></circle>
+  </g>
+  <g><circle class="tw" cx="254" cy="90" r="2.2" fill="#ffffff" style="animation-delay:1.26s"/><circle class="tw" cx="853" cy="90" r="1.9" fill="#ffffff" style="animation-delay:0.47s"/><circle class="tw" cx="464" cy="84" r="1.9" fill="#eab308" style="animation-delay:0.98s"/><circle class="tw" cx="219" cy="348" r="1.9" fill="#ffffff" style="animation-delay:2.08s"/><circle class="tw" cx="1048" cy="168" r="1.6" fill="#eab308" style="animation-delay:1.24s"/><circle class="tw" cx="1023" cy="317" r="2.2" fill="#eab308" style="animation-delay:2.28s"/><circle class="tw" cx="189" cy="31" r="1.4" fill="#eab308" style="animation-delay:1.58s"/><circle class="tw" cx="1158" cy="129" r="1.8" fill="#ffffff" style="animation-delay:0.37s"/><circle class="tw" cx="517" cy="59" r="2.3" fill="#eab308" style="animation-delay:1.6s"/><circle class="tw" cx="634" cy="336" r="1.9" fill="#ffffff" style="animation-delay:0.1s"/><circle class="tw" cx="320" cy="47" r="1.2" fill="#ffffff" style="animation-delay:2.39s"/><circle class="tw" cx="815" cy="345" r="2.4" fill="#eab308" style="animation-delay:2.03s"/><circle class="tw" cx="1002" cy="140" r="2.1" fill="#ffffff" style="animation-delay:2.76s"/><circle class="tw" cx="1188" cy="267" r="1.4" fill="#ffffff" style="animation-delay:2.45s"/><circle class="tw" cx="963" cy="294" r="1.5" fill="#eab308" style="animation-delay:1.66s"/><circle class="tw" cx="196" cy="293" r="1.7" fill="#ffffff" style="animation-delay:0.22s"/><circle class="tw" cx="103" cy="309" r="1.6" fill="#eab308" style="animation-delay:0.84s"/><circle class="tw" cx="186" cy="345" r="2.3" fill="#ffffff" style="animation-delay:2.42s"/><circle class="tw" cx="455" cy="60" r="1.1" fill="#ffffff" style="animation-delay:0.69s"/><circle class="tw" cx="121" cy="320" r="2.3" fill="#ffffff" style="animation-delay:2.34s"/><circle class="tw" cx="145" cy="136" r="1.2" fill="#ffffff" style="animation-delay:0.98s"/><circle class="tw" cx="563" cy="22" r="1.1" fill="#ffffff" style="animation-delay:0.07s"/><circle class="tw" cx="18" cy="24" r="1.8" fill="#eab308" style="animation-delay:1.25s"/><circle class="tw" cx="617" cy="15" r="1.9" fill="#ffffff" style="animation-delay:0.5s"/><circle class="tw" cx="194" cy="149" r="1.4" fill="#eab308" style="animation-delay:1.76s"/><circle class="tw" cx="35" cy="64" r="1.0" fill="#ffffff" style="animation-delay:1.06s"/><circle class="tw" cx="1174" cy="28" r="2.1" fill="#eab308" style="animation-delay:2.61s"/><circle class="tw" cx="879" cy="349" r="2.1" fill="#ffffff" style="animation-delay:1.93s"/><circle class="tw" cx="143" cy="169" r="1.7" fill="#eab308" style="animation-delay:0.01s"/><g transform="translate(1040 92)"><circle r="34" fill="#eab308" class="glow"/><circle cx="14" cy="-8" r="30" fill="#0b0f19"/></g></g>
+  <text class="fade" x="600" y="92" text-anchor="middle" font-size="15" letter-spacing="5" fill="#14b8a6" font-weight="600">ISLAMIC GUIDANCE · NEXT.JS</text>
+  <text class="fade" style="animation-delay:.15s" x="600" y="161" text-anchor="middle" font-size="66" font-weight="800" fill="url(#ttl)" letter-spacing="-1">Rooh-e-Hidayat</text>
+  <g clip-path="url(#type)"><text x="600" y="228" text-anchor="middle" font-size="25" fill="#c9d1d9">Umrah, Hajj and Quran guidance, redesigned</text></g>
+  <g class="chip" style="animation-delay:1.60s"><rect x="342" y="252" width="137" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#14b8a6" stroke-opacity=".7"/><text x="411" y="274" text-anchor="middle" font-size="15" fill="#e6edf3">Umrah reader</text></g><g class="chip" style="animation-delay:1.75s"><rect x="492" y="252" width="128" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#eab308" stroke-opacity=".7"/><text x="556" y="274" text-anchor="middle" font-size="15" fill="#e6edf3">Hajj reader</text></g><g class="chip" style="animation-delay:1.90s"><rect x="632" y="252" width="77" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#14b8a6" stroke-opacity=".7"/><text x="670" y="274" text-anchor="middle" font-size="15" fill="#e6edf3">Quran</text></g><g class="chip" style="animation-delay:2.05s"><rect x="720" y="252" width="137" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#eab308" stroke-opacity=".7"/><text x="789" y="274" text-anchor="middle" font-size="15" fill="#e6edf3">Daily quotes</text></g>
+  <rect x="0" y="352" width="1200" height="8" fill="url(#bar)" opacity=".85"/>
+</svg>
